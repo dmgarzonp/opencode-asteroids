@@ -47,5 +47,5 @@ jobs:
             git add .
             git commit -m "feat: cambios generados por opencode para #${{ github.event.issue.number }}"
             git push -u origin "$BRANCH"
-            gh pr create --title "Implementación para #${{ github.event.issue.number }}" --body "Cambios generados automáticamente para el issue #${{ github.event.issue.number }}." --head "$BRANCH"
-          fi
+            gh pr create --repo ${{ github.repository }} --title "Implementación para #${{ github.event.issue.number }}" --body "Cambios generados automáticamente para el issue #${{ github.event.issue.number }}." --head "$BRANCH"
+
